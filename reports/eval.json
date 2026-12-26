@@ -1,0 +1,387 @@
+{
+  "cases": 10,
+  "field_accuracy": {
+    "avoid_contains": 0.778,
+    "require_locations": 1.0,
+    "seniority": 1.0,
+    "skills_any": 0.875,
+    "wants_contains": 1.0,
+    "years": 1.0
+  },
+  "overall_field_accuracy": 0.912,
+  "exact_case_accuracy": 0.8,
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "requests": 10,
+    "retries": 0
+  },
+  "per_case": [
+    {
+      "id": "g01",
+      "fields": {
+        "seniority": true,
+        "skills_any": true,
+        "require_locations": true,
+        "avoid_contains": true,
+        "wants_contains": true
+      },
+      "passed": true,
+      "profile": {
+        "headline": "I'm a third year CSE student in Gurgaon",
+        "wants": "build LLM agents",
+        "skills": [
+          "Python",
+          "RAG",
+          "LLM"
+        ],
+        "years_experience": 0.0,
+        "seniority": "intern",
+        "constraints": [
+          {
+            "kind": "location",
+            "value": "Gurugram",
+            "polarity": "require",
+            "source_span": "gurgaon"
+          },
+          {
+            "kind": "other",
+            "value": "a sales role",
+            "polarity": "avoid",
+            "source_span": "I would never take a sales role."
+          }
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "id": "g02",
+      "fields": {
+        "skills_any": true,
+        "require_locations": true,
+        "avoid_contains": true
+      },
+      "passed": true,
+      "profile": {
+        "headline": "Looking for backend work with Postgres and Docker, remote is fine, anything but unpaid internships",
+        "wants": "backend work with Postgres and Docker",
+        "skills": [
+          "Docker"
+        ],
+        "years_experience": 0.0,
+        "seniority": "intern",
+        "constraints": [
+          {
+            "kind": "location",
+            "value": "Remote",
+            "polarity": "require",
+            "source_span": "remote"
+          },
+          {
+            "kind": "other",
+            "value": "unpaid internships",
+            "polarity": "avoid",
+            "source_span": "anything but unpaid internships."
+          }
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "id": "g03",
+      "fields": {
+        "seniority": true,
+        "require_locations": true,
+        "avoid_contains": true,
+        "wants_contains": true
+      },
+      "passed": true,
+      "profile": {
+        "headline": "Final year student",
+        "wants": "data analyst roles in Bengaluru",
+        "skills": [],
+        "years_experience": 0.0,
+        "seniority": "junior",
+        "constraints": [
+          {
+            "kind": "location",
+            "value": "Bengaluru",
+            "polarity": "require",
+            "source_span": "bengaluru"
+          },
+          {
+            "kind": "other",
+            "value": "night shift",
+            "polarity": "avoid",
+            "source_span": "No night shift."
+          }
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "id": "g04",
+      "fields": {
+        "skills_any": true,
+        "avoid_contains": true,
+        "years": true
+      },
+      "passed": true,
+      "profile": {
+        "headline": "I want to work on computer vision with OpenCV and PyTorch",
+        "wants": "computer vision with OpenCV and PyTorch",
+        "skills": [
+          "Pytorch",
+          "Opencv"
+        ],
+        "years_experience": 1.0,
+        "seniority": "intern",
+        "constraints": [
+          {
+            "kind": "other",
+            "value": "cold calling",
+            "polarity": "avoid",
+            "source_span": "No cold calling."
+          }
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "id": "g05",
+      "fields": {
+        "seniority": true,
+        "skills_any": true,
+        "require_locations": true
+      },
+      "passed": true,
+      "profile": {
+        "headline": "Second year, interested in frontend",
+        "wants": "in Pune",
+        "skills": [
+          "Typescript",
+          "React"
+        ],
+        "years_experience": 0.0,
+        "seniority": "intern",
+        "constraints": [
+          {
+            "kind": "location",
+            "value": "Pune",
+            "polarity": "require",
+            "source_span": "pune"
+          }
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "id": "g06",
+      "fields": {
+        "skills_any": false,
+        "require_locations": true,
+        "avoid_contains": false
+      },
+      "passed": false,
+      "profile": {
+        "headline": "I want QA automation work with Selenium and Pytest",
+        "wants": "QA automation work with Selenium and Pytest",
+        "skills": [],
+        "years_experience": 0.0,
+        "seniority": "intern",
+        "constraints": [
+          {
+            "kind": "location",
+            "value": "Remote",
+            "polarity": "require",
+            "source_span": "remote"
+          }
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "id": "g07",
+      "fields": {
+        "seniority": true,
+        "skills_any": true,
+        "require_locations": true,
+        "avoid_contains": false
+      },
+      "passed": false,
+      "profile": {
+        "headline": "Final year design student, I want UX roles in Mumbai using Figma",
+        "wants": "UX roles in Mumbai using Figma",
+        "skills": [
+          "Figma"
+        ],
+        "years_experience": 0.0,
+        "seniority": "junior",
+        "constraints": [
+          {
+            "kind": "location",
+            "value": "Mumbai",
+            "polarity": "require",
+            "source_span": "mumbai"
+          }
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "id": "g08",
+      "fields": {
+        "seniority": true,
+        "skills_any": true,
+        "avoid_contains": true
+      },
+      "passed": true,
+      "profile": {
+        "headline": "Third year, I'd like to do ML engineering with scikit-learn and Pandas",
+        "wants": "do ML engineering with scikit-learn and Pandas",
+        "skills": [
+          "scikit-learn",
+          "Pandas"
+        ],
+        "years_experience": 0.0,
+        "seniority": "intern",
+        "constraints": [
+          {
+            "kind": "other",
+            "value": "bond",
+            "polarity": "avoid",
+            "source_span": "No bond."
+          }
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "id": "g09",
+      "fields": {
+        "require_locations": true,
+        "avoid_contains": true,
+        "wants_contains": true
+      },
+      "passed": true,
+      "profile": {
+        "headline": "I want to build LLM-powered agents with tool use and retrieval, and evaluate output quality",
+        "wants": "build LLM-powered agents with tool use and retrieval",
+        "skills": [
+          "LLM"
+        ],
+        "years_experience": 0.0,
+        "seniority": "intern",
+        "constraints": [
+          {
+            "kind": "location",
+            "value": "Gurugram",
+            "polarity": "require",
+            "source_span": "gurugram"
+          },
+          {
+            "kind": "location",
+            "value": "Remote",
+            "polarity": "require",
+            "source_span": "remote"
+          },
+          {
+            "kind": "other",
+            "value": "a sales role",
+            "polarity": "avoid",
+            "source_span": "I would never take a sales role."
+          }
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "id": "g10",
+      "fields": {
+        "skills_any": true,
+        "require_locations": true,
+        "avoid_contains": true
+      },
+      "passed": true,
+      "profile": {
+        "headline": "Looking for a security internship in Hyderabad",
+        "wants": "a security internship in Hyderabad",
+        "skills": [
+          "Python"
+        ],
+        "years_experience": 0.0,
+        "seniority": "intern",
+        "constraints": [
+          {
+            "kind": "location",
+            "value": "Hyderabad",
+            "polarity": "require",
+            "source_span": "hyderabad"
+          },
+          {
+            "kind": "other",
+            "value": "night shift",
+            "polarity": "avoid",
+            "source_span": "Anything but night shift."
+          }
+        ],
+        "confidence": 0.55
+      }
+    }
+  ],
+  "multi_turn": {
+    "checks": {
+      "retains_first_turn_constraint": true,
+      "adds_second_turn_location": true,
+      "adds_second_turn_skill": true,
+      "does_not_duplicate_constraints": true,
+      "constraint_count_grows": true
+    },
+    "passed": true,
+    "first_turn": {
+      "headline": "Third year CSE student",
+      "wants": "LLM agent work",
+      "skills": [
+        "LLM"
+      ],
+      "years_experience": 0.0,
+      "seniority": "intern",
+      "constraints": [
+        {
+          "kind": "other",
+          "value": "a sales role",
+          "polarity": "avoid",
+          "source_span": "I would never take a sales role."
+        }
+      ],
+      "confidence": 0.55
+    },
+    "second_turn": {
+      "headline": "Third year CSE student",
+      "wants": "LLM agent work",
+      "skills": [
+        "Fastapi",
+        "Docker",
+        "LLM"
+      ],
+      "years_experience": 0.0,
+      "seniority": "intern",
+      "constraints": [
+        {
+          "kind": "other",
+          "value": "a sales role",
+          "polarity": "avoid",
+          "source_span": "I would never take a sales role."
+        },
+        {
+          "kind": "location",
+          "value": "Remote",
+          "polarity": "require",
+          "source_span": "remote"
+        }
+      ],
+      "confidence": 0.55
+    }
+  },
+  "backend": "rules"
+}
